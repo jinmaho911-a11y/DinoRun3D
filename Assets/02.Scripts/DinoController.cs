@@ -2,15 +2,27 @@ using UnityEngine;
 
 public class DinoController : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public float moveSpeed;
     void Start()
     {
-        
     }
 
-    // Update is called once per frame
     void Update()
     {
-        
+            transform.position += Vector3.forward * moveSpeed * Time.deltaTime;
+
+        if (Input.GetKey(KeyCode.A))
+        {
+            transform.position += Vector3.left * moveSpeed * Time.deltaTime;
+        }
+        if (Input.GetKey(KeyCode.D))
+        {
+            transform.position += Vector3.right * moveSpeed * Time.deltaTime;
+        }
     }
 }
+
+//슈퍼 컴퓨터의 400번 업데이트 = X 3 X 400 = 1200
+//일반 30번 업데이트 X 3 X 30 = 90
+//숫펄  1x1/400x400x3= 3
+//일봔 1x1/30x30x3= 3
