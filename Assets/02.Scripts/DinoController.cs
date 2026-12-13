@@ -2,22 +2,23 @@ using UnityEngine;
 
 public class DinoController : MonoBehaviour
 {
-    public float moveSpeed;
+    public float XmoveSpeed;
+    public float ZmoveSpeed;
     void Start()
     {
     }
 
     void Update()
     {
-            transform.position += Vector3.forward * moveSpeed * Time.deltaTime;
+            transform.position += Vector3.forward * ZmoveSpeed * Time.deltaTime;
 
-        if (Input.GetKey(KeyCode.A))
+        if (Input.GetKey(KeyCode.LeftArrow))
         {
-            transform.position += Vector3.left * moveSpeed * Time.deltaTime;
+            transform.position += Vector3.left * XmoveSpeed * Time.deltaTime;
         }
-        if (Input.GetKey(KeyCode.D))
+        if (Input.GetKey(KeyCode.RightArrow))
         {
-            transform.position += Vector3.right * moveSpeed * Time.deltaTime;
+            transform.position += Vector3.right * XmoveSpeed * Time.deltaTime;
         }
     }
 }
