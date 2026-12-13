@@ -7,7 +7,7 @@ public class DinoCamera : MonoBehaviour
 
     void Start()
     {
-        offset = transform.position - target.position; //타겟과 카메라 사이 거리
+        offset = target.position - transform.position; //타겟과 카메라 사이 거리
     }
 
     // Update is called once per frame
