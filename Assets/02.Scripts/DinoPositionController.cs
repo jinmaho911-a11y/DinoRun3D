@@ -14,6 +14,7 @@ public class DinoPositionController : MonoBehaviour
     void Update()
     {
         SetDinoPosition();
+
     }
     private void SetDinoPosition()
     {
@@ -34,7 +35,15 @@ public class DinoPositionController : MonoBehaviour
 
             // 새로운 위치로 자식 오브젝트를 위치시킴
             raptors.GetChild(i).localPosition = new Vector3(x, 0, z);
+
+
+            if (raptors.childCount >= 10)
+            {
+                Destroy(raptors.GetChild(0).gameObject);
+            }
+
         }
+        
     }
 }
 

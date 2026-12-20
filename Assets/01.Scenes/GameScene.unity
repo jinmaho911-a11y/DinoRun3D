@@ -542,7 +542,7 @@ GameObject:
   - component: {fileID: 519467800}
   - component: {fileID: 519467799}
   m_Layer: 0
-  m_Name: Text (TMP)
+  m_Name: DinoCountText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1138,6 +1138,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1545688191}
   - component: {fileID: 1545688190}
+  - component: {fileID: 1545688192}
   m_Layer: 0
   m_Name: Reptor_NumberBullbe
   m_TagString: Untagged
@@ -1221,6 +1222,20 @@ Transform:
   - {fileID: 519467798}
   m_Father: {fileID: 734292595}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1545688192
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1545688189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba63675ffb960e645807fdb208868e07, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DinoCounter
+  dinoCountText: {fileID: 519467799}
+  dinoParent: {fileID: 972743245}
 --- !u!4 &1581603440 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6279471399276436176, guid: fd03a296e0bd90343baab9c1aa106c37, type: 3}

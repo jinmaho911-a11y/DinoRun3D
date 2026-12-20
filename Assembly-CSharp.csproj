@@ -57,6 +57,7 @@
     <Compile Include="Assets\ComicCreator\Scripts\Cover.cs" />
     <Compile Include="Assets\02.Scripts\DinoController.cs" />
     <Compile Include="Assets\ComicCreator\Scripts\ChoiceDiamondManager.cs" />
+    <Compile Include="Assets\02.Scripts\DinoCounter.cs" />
     <Compile Include="Assets\ComicCreator\Scripts\LinearComic.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
     <Compile Include="Assets\FerociousIndustries\PBRDinosaurs\PBRVelociraptor\Scripts\RaptorSoundEffects.cs" />
