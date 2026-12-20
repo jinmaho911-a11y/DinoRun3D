@@ -1,44 +1,23 @@
-
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class DinoPositionController : MonoBehaviour
 {
-    public float daching;
+    public float dinoGapX;
 
     void Start()
-    { 
+    {
+
     }
 
     void Update()
     {
-        //ì´ ìŠ¤í¬ë¦½íŠ¸ê°€ ìˆëŠ” ì˜¤ë¸Œì íŠ¸ì˜ ìì‹ ì˜¤ë¸Œì íŠ¸ì˜ ê°œìˆ˜ë§Œí¼ ë°˜ë³µ
-        //for (int i = 0; i < transform.childCount; i++)
-        //{
-        //    //xì¶•ì˜ ê°„ê²©
-        //    float x = i * 3;
+        float startPosX = (transform.childCount * -(dinoGapX / 2)) + (dinoGapX / 2);  // xÃàÀÇ ½ÃÀÛ Æ÷Áö¼Ç
 
-        //    // ê°¯ ì°¨ì¼ë“œ í•¨ìˆ˜ë¥¼ ì´ìš©í•´ ì¸ë±ìŠ¤ ë²ˆí˜¸(ìœ ë‹ˆí‹°ì—ì„œ ìì‹ ì˜¤ë¸Œì íŠ¸ì˜ ìœ„ì—ì„œë¶€í„° ìˆœì„œ) ìˆœì„œëŒ€ë¡œ ê²Ÿê³  ìœ„ì—ì„œ ê³„ì‚°í•œ zê°’ìœ¼ë¡œ ë°°ì¹˜
-        //    transform.GetChild(i).localPosition = Vector3.right * x;
-
-
-
-        //}
-        //ì´ ìŠ¤í¬ë¦½íŠ¸ê°€ ìˆëŠ” ì˜¤ë¸Œì íŠ¸ì˜ ìì‹ ì˜¤ë¸Œì íŠ¸ì˜ ê°œìˆ˜ë§Œí¼ ë°˜ë³µ
-        for (int i = 0; i < transform.childCount/2; i++)
+        // ÀÌ ½ºÅ©¸³Æ®°¡ ÀÖ´Â ¿ÀºêÁ§Æ®ÀÇ ÀÚ½Ä ¿ÀºêÁ§Æ®ÀÇ °³¼ö¸¸Å­ ¹İº¹
+        for (int i = 0; i < transform.childCount; i++)
         {
-            //xì¶•ì˜ ê°„ê²©
-            float x = i * daching;
-            
-
-            // ê°¯ ì°¨ì¼ë“œ í•¨ìˆ˜ë¥¼ ì´ìš©í•´ ì¸ë±ìŠ¤ ë²ˆí˜¸(ìœ ë‹ˆí‹°ì—ì„œ ìì‹ ì˜¤ë¸Œì íŠ¸ì˜ ìœ„ì—ì„œë¶€í„° ìˆœì„œ) ìˆœì„œëŒ€ë¡œ ê²Ÿê³  ìœ„ì—ì„œ ê³„ì‚°í•œ zê°’ìœ¼ë¡œ ë°°ì¹˜
-            transform.GetChild(i).localPosition = Vector3.right * x;
-            for (int j = 0; j < transform.childCount / 2; j++)
-            {
-                transform.GetChild(i).localPosition = Vector3.right * -x;
-            }
+            // GetChildÇÔ¼ö¸¦ ÀÌ¿ëÇØ ÀÎµ¦½º ¹øÈ£(À¯´ÏÆ¼¿¡¼­ ÀÚ½Ä ¿ÀºêÁ§Æ®ÀÇ ¸Ç À§¿¡¼­ºÎÅÍÀÇ ¼ø¼­)¼ø¼­´ë·Î °è»êÇÑ z°ª
+            transform.GetChild(i).localPosition = new Vector3(startPosX + (dinoGapX * i), 0, 0);
         }
-        
-
     }
 }
